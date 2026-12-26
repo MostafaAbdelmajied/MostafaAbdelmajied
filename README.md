@@ -1,13 +1,15 @@
 <p align="center">
-  <img width="100%" alt="Mostafa Abdelmajied — Backend Software Engineer" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0D172A,100:124052&amp;height=180&amp;text=Mostafa%20Abdelmajied&amp;fontColor=F0FDFA&amp;fontSize=44&amp;fontAlignY=41&amp;desc=Backend%20Software%20Engineer&amp;descSize=20&amp;descAlignY=66&amp;descColor=5EEAD4" />
+  <img width="100%" alt="Mostafa Abdelmajied — Software Engineer" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0D172A,100:124052&amp;height=180&amp;text=Mostafa%20Abdelmajied&amp;fontColor=F0FDFA&amp;fontSize=44&amp;fontAlignY=41&amp;desc=Software%20Engineer&amp;descSize=20&amp;descAlignY=66&amp;descColor=5EEAD4" />
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/mostafa-abdelmajied-a691ab216"><img alt="Connect with me on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="https://github.com/MostafaAbdelmajied?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Repositories-164E63?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>👋 About me
-I’m a backend engineer based in Mansoura, Egypt. I build APIs with Laravel, Django, and FastAPI, from auction and payment systems to an Arabic legal assistant for renters.
-
-I’m currently learning Go and exploring how databases store and retrieve data.
+I’m a software engineer specializing in backend development. I care about fast APIs, efficient database queries, and code that’s easy to maintain.
+- Backend — I build REST APIs with Laravel (PHP), Django and FastAPI (Python), and Express and NestJS (Node.js).
+- Frontend — I use Vue and React to build interfaces that connect to those APIs.
+- AI features — I’ve built RAG applications with LangChain and a multi-agent customer support system with LangGraph.
+I’m currently learning Go and exploring how database indexing affects query performance.
 💼 Professional experience
 Backend Developer · El-Ryad · Mansoura, Egypt · June 2024 – October 2025
 
